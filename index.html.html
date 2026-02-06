@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNTUK NASYWA SAYANG</title>
+    <style>
+        /* Mengunci layar agar se-frame penuh dan tidak bisa scroll */
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* Mencegah scroll di HP/Laptop */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Arial Black', sans-serif;
+            animation: bgBrutal 0.15s infinite; /* Jedag-jedug background */
+        }
+
+        @keyframes bgBrutal {
+            0% { background-color: #ff0000; }
+            33% { background-color: #00ff00; }
+            66% { background-color: #0000ff; }
+            100% { background-color: #ff00ff; }
+        }
+
+        /* Container utama yang responsif di HP & Laptop */
+        .main-frame {
+            width: 90vw; /* 90% lebar layar */
+            height: 90vh; /* 90% tinggi layar */
+            background: rgba(255, 255, 255, 0.85);
+            border: 8px solid #000;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+            animation: shake 0.1s infinite; /* Efek getar */
+        }
+
+        @keyframes shake {
+            0% { transform: translate(1px, 1px); }
+            50% { transform: translate(-2px, -1px); }
+            100% { transform: translate(1px, 1px); }
+        }
+
+        /* Efek Zoom In Zoom Out Gambar (Tetap Diam di Tengah) */
+        .img-wrapper {
+            margin-bottom: 20px;
+        }
+
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 6px solid #ff4b6e;
+            /* Animasi Zoom In Zoom Out tanpa pindah tempat */
+            animation: zoomPulse 1.5s ease-in-out infinite; 
+        }
+
+        /* Khusus HP: Gambar diperkecil sedikit agar muat */
+        @media (max-width: 600px) {
+            .profile-img {
+                width: 180px;
+                height: 180px;
+            }
+            h1 { font-size: 1.5rem !important; }
+        }
+
+        @keyframes zoomPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.25); } /* Zoom In */
+            100% { transform: scale(1); } /* Zoom Out */
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #000;
+            margin: 10px 0;
+            animation: textColor 0.3s infinite;
+            text-align: center;
+        }
+
+        @keyframes textColor {
+            0% { color: #ff00ff; }
+            50% { color: #00ffff; }
+            100% { color: #ffff00; }
+        }
+
+        .pantun-box {
+            background: yellow;
+            padding: 10px;
+            transform: rotate(-2deg);
+            border: 3px solid #000;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            background: #ff4b6e;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-frame">
+        <div class="img-wrapper">
+            <img src="miwmiw.jpeg" alt="Nasywa & Rijal" class="profile-img">
+        </div>
+
+        <h1>NASYWA SAYANG</h1>
+
+        <div class="pantun-box">
+            <p style="margin:0; font-weight:bold;">IKAN HIU MAKAN TOMAT,</p>
+            <p style="margin:0; font-weight:bold;">ILOPYU SOMAC!! ❤️</p>
+        </div>
+
+        <button onclick="alert('I Love You, Nasywa dari Rijal tercynk! ❤️')">KLIK UNTUK CINTA</button>
+    </div>
+
+</body>
+</html>
